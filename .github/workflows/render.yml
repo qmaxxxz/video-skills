@@ -54,7 +54,7 @@ jobs:
         if: startsWith(inputs.mode, 'bang-motion')
         run: |
           npm i --no-save puppeteer
-          sed "s/args: \[/args: ['--no-sandbox', /" skills/bang-motion/scripts/export-frames.mjs > skills/bang-motion/scripts/export-ci.mjs
+          bash .github/ci-patch.sh
           python3 -m http.server 5178 >/dev/null 2>&1 &
           sleep 2
 
