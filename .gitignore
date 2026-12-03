@@ -1,0 +1,11 @@
+# hasil render jangan masuk repo (besar)
+output/*
+!output/.gitkeep
+*.mp4
+*.mov
+*.wav
+__pycache__/
+*.pyc
+.DS_Store
+node_modules/
+.env
